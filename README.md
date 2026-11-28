@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# anishbhat.in
 
-## Getting Started
+Personal site of Anish Bhat — AI engineer. Static, no framework: Vite + vanilla
+HTML/CSS/JS, with a markdown-driven blog that builds to static pages.
 
-First, run the development server:
+## Run it
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev        # http://localhost:3000
+npm run build      # → dist/
+npm run preview    # serve the built dist/
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+`npm run build` runs `vite build` and then `scripts/build-blog.mjs`, which emits
+one static page per markdown post plus `sitemap.xml` and `rss.xml`. Vercel runs
+the same command — nothing extra to configure.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Publishing a blog post
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Add a markdown file to `content/blog/` and push. See **[WRITING.md](WRITING.md)**
+for the full guide, or:
 
-## Learn More
+```bash
+npm run new:post -- "Your post title"
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Pages
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| URL | Source |
+| --- | --- |
+| `/` | `index.html` + `main.js` |
+| `/blog.html` | `blog.html` + `blog.js` |
+| `/blog/<slug>/` | `content/blog/*.md` rendered into `post.html` |
+| `/rss.xml`, `/sitemap.xml` | generated at build time |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Editing content
 
-## Deploy on Vercel
+| What | Where |
+| --- | --- |
+| Projects (titles, architecture, outcomes, links, images) | the `projects` array in `main.js` |
+| Research papers | the `#research` section in `index.html` |
+| Experience, journey, about, contact | their sections in `index.html` |
+| **Your profile photo** | `public/profile.png` — replace the file, keep the name |
+| Project images | `public/images/project1-6.png`, `public/images/svarra.png` |
+| Blog images | `public/images/blog/` |
+| Résumé PDF | `public/Anish_AIML_007.pdf` |
+| Contact form backend | `WEB3FORMS_KEY` at the top of `main.js` (empty = mailto fallback) |
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Design system
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+All colours, type and spacing are CSS custom properties at the top of
+`style.css`, with a full dark-mode set under `:root[data-theme='dark']`. Change a
+token there and it propagates everywhere. `blog.css` adds the article and index
+styles on top.
