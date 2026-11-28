@@ -1,32 +1,44 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Anish Bhat — AI Engineer Portfolio</title>
+  <title>Anish Bhat — AI Engineer</title>
   <meta name="author" content="Anish Bhat" />
   <meta name="description"
-    content="Portfolio of Anish Bhat — AI/ML Engineer and Backend Developer specializing in Generative AI, Large Language Models, RAG systems, multi-agent architectures, and production-grade AI solutions." />
-  <meta name="keywords" content="Anish Bhat, AI Engineer, Machine Learning, Deep Learning, Generative AI, LLMs, RAG Systems, Multi-Agent Architecture, Backend Developer, Python" />
-  
-  <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://anishbhat.in/" />
-  <meta property="og:title" content="Anish Bhat — AI Engineer Portfolio" />
-  <meta property="og:description" content="Portfolio of Anish Bhat — AI/ML Engineer and Backend Developer specializing in Generative AI, Large Language Models, RAG systems, multi-agent architectures, and production-grade AI solutions." />
-  <meta property="og:image" content="https://anishbhat.in/profile.png" />
-
-  <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image" />
-  <meta property="twitter:url" content="https://anishbhat.in/" />
-  <meta property="twitter:title" content="Anish Bhat — AI Engineer Portfolio" />
-  <meta property="twitter:description" content="Portfolio of Anish Bhat — AI/ML Engineer and Backend Developer specializing in Generative AI, Large Language Models, RAG systems, multi-agent architectures, and production-grade AI solutions." />
-  <meta property="twitter:image" content="https://anishbhat.in/profile.png" />
-
-  <!-- Canonical Link -->
+    content="Anish Bhat is an AI engineer working on real-time recommendation and large-scale customer personalisation, voice AI and agentic automation, owning problems from data to production." />
+  <meta name="keywords"
+    content="Anish Bhat, AI Engineer, Recommendation Systems, Personalisation, Machine Learning, Voice AI, Agentic AI, Multi-Agent Systems, RAG, Model Quantization, Edge AI, Python, FastAPI" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#f2f0ec" />
   <link rel="canonical" href="https://anishbhat.in/" />
 
-  <!-- Structured Data for SEO -->
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Anish Bhat" />
+  <meta property="og:url" content="https://anishbhat.in/" />
+  <meta property="og:title" content="Anish Bhat — AI Engineer" />
+  <meta property="og:description"
+    content="AI engineer working on real-time recommendation and large-scale customer personalisation, voice AI and agentic automation, owning problems from data to production." />
+  <meta property="og:image" content="https://anishbhat.in/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Anish Bhat, AI Engineer. Recommendation, personalisation and the models and pipelines behind them." />
+  <meta property="og:locale" content="en_IN" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://anishbhat.in/" />
+  <meta name="twitter:title" content="Anish Bhat — AI Engineer" />
+  <meta name="twitter:description"
+    content="AI engineer working on real-time recommendation and large-scale customer personalisation, voice AI and agentic automation." />
+  <meta name="twitter:image" content="https://anishbhat.in/og.png" />
+  <meta name="twitter:image:alt" content="Anish Bhat, AI Engineer" />
+
+  <link rel="alternate" type="application/rss+xml" title="Anish Bhat — Blog" href="/rss.xml" />
+
+  <!-- Structured data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -35,659 +47,798 @@
     "url": "https://anishbhat.in",
     "jobTitle": "AI Engineer",
     "image": "https://anishbhat.in/profile.png",
-    "sameAs": [
-      "https://github.com/Cobot69",
-      "https://linkedin.com/in/anishbhat00"
-    ]
+    "email": "mailto:bhata744@gmail.com",
+    "description": "AI engineer working on real-time recommendation and large-scale customer personalisation, voice AI and agentic automation.",
+    "address": { "@type": "PostalAddress", "addressLocality": "Bengaluru", "addressRegion": "Karnataka", "addressCountry": "IN" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "KLE Technological University" },
+    "knowsAbout": ["Recommendation Systems", "Personalisation", "Machine Learning", "Voice AI", "Multi-Agent Systems", "Retrieval-Augmented Generation", "Computer Vision", "Model Quantization", "Backend Engineering"],
+    "sameAs": ["https://github.com/Cobot69", "https://linkedin.com/in/anishbhat00", "https://www.instagram.com/anishbhat1/"]
   }
   </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Anish Bhat",
+    "url": "https://anishbhat.in",
+    "inLanguage": "en",
+    "author": { "@type": "Person", "name": "Anish Bhat" }
+  }
+  </script>
+
+  <!-- Theme before paint, so there is no flash -->
+  <script>
+    (function () {
+      try {
+        /* Light is the default. Only an explicit choice switches it,
+           and that choice persists. */
+        var s = localStorage.getItem('theme');
+        document.documentElement.setAttribute('data-theme', s === 'dark' ? 'dark' : 'light');
+        /* Reveal animations hide content until JS runs, so only arm them when it does. */
+        document.documentElement.classList.add('js');
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+        document.documentElement.classList.add('js');
+      }
+    })();
+  </script>
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/profile.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="./style.css" />
 </head>
+
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
-  <!-- ═══════════════════ NAVIGATION ═══════════════════ -->
-  <nav id="main-nav" class="nav" aria-label="Primary">
+  <!-- ═══════════════ NAV ═══════════════ -->
+  <header class="nav" id="nav">
     <div class="nav__inner">
-      <button class="nav__hamburger" id="nav-hamburger" aria-label="Toggle menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-      <ul class="nav__links" id="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#journey">Journey</a></li>
-        <li><a href="#research">Research</a></li>
-        <li><a href="#myself">Myself</a></li>
-        <li><a href="#blog">Blog</a></li>
-        <li><a href="#contact">Contact</a></li>
-        <li><a href="/Anish_AIML_007.pdf" target="_blank" class="nav__resume">Resume ↗</a></li>
-      </ul>
-    </div>
-  </nav>
-
-  <!-- ═══════════════════ HERO ═══════════════════ -->
-  <section id="hero" class="hero" data-section="hero">
-    <div class="hero__content">
-      <h1 class="hero__title" id="hero-title">
-        <span class="hero__letter" style="--i:0">P</span><span class="hero__letter" style="--i:1">O</span><span
-          class="hero__letter" style="--i:2">R</span><span class="hero__letter" style="--i:3">T</span><span
-          class="hero__letter" style="--i:4">F</span><span class="hero__letter" style="--i:5">O</span><span
-          class="hero__letter" style="--i:6">L</span><span class="hero__letter" style="--i:7">I</span><span
-          class="hero__letter" style="--i:8">O</span>
-      </h1>
-    </div>
-    <div class="hero__scroll-hint">
-      <span class="hero__scroll-text">Scroll</span>
-      <div class="hero__scroll-line"></div>
-    </div>
-  </section>
-
-  <!-- ═══════════════════ ABOUT ═══════════════════ -->
-  <section id="about" class="about" data-section="about">
-    <div class="about__container reveal">
-      <div class="about__image-side">
-        <div class="about__arch-border">
-          <div class="about__arch">
-            <img src="/profile.png" alt="Anish Bhat — AI Engineer" class="about__photo" />
-          </div>
-        </div>
-      </div>
-      <div class="about__content-side">
-        <h2 class="about__name">Anish Bhat</h2>
-        <a href="#contact" class="about__btn">About Me</a>
-        <p class="about__bio">
-          AI/ML Engineer and backend developer with hands-on experience designing scalable backend systems, API-driven
-          architectures, and production-grade ML pipelines.<br /><br />
-          Proficient in Python, OOP, and clean code practices with a strong emphasis on writing test cases, debugging
-          production issues, and maintaining reliable version control workflows.<br /><br />
-          Proven track record of shipping end-to-end systems—from architecture design through testing and
-          deployment—with measurable impact on performance, reliability, and business outcomes.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════════ SKILLS ═══════════════════ -->
-  <section id="skills" class="skills" data-section="skills">
-    <div class="skills__divider"></div>
-    <div class="skills__container reveal">
-      <h2 class="skills__heading">Technical Skills</h2>
-      <div class="skills__marquee">
-        <div class="skills__marquee-track">
-          <span>Machine Learning</span><span class="dot">·</span>
-          <span>Deep Learning</span><span class="dot">·</span>
-          <span>NLP</span><span class="dot">·</span>
-          <span>Computer Vision</span><span class="dot">·</span>
-          <span>Transformers</span><span class="dot">·</span>
-          <span>RAG Systems</span><span class="dot">·</span>
-          <span>Agentic Systems</span><span class="dot">·</span>
-          <span>Model Quantization</span><span class="dot">·</span>
-          <span>Machine Learning</span><span class="dot">·</span>
-          <span>Deep Learning</span><span class="dot">·</span>
-          <span>NLP</span><span class="dot">·</span>
-          <span>Computer Vision</span><span class="dot">·</span>
-          <span>Transformers</span><span class="dot">·</span>
-          <span>RAG Systems</span><span class="dot">·</span>
-          <span>Agentic Systems</span><span class="dot">·</span>
-          <span>Model Quantization</span><span class="dot">·</span>
-        </div>
-      </div>
-      <div class="skills__grid">
-        <div class="skills__category">
-          <h3 class="skills__cat-title">AI &amp; Machine Learning</h3>
-          <div class="skills__tags">
-            <span class="skills__tag">Deep Learning</span>
-            <span class="skills__tag">Computer Vision</span>
-            <span class="skills__tag">NLP</span>
-            <span class="skills__tag">Generative AI</span>
-            <span class="skills__tag">Transformers</span>
-            <span class="skills__tag">RAG</span>
-            <span class="skills__tag">Agentic Systems</span>
-            <span class="skills__tag">Quantization</span>
-          </div>
-        </div>
-        <div class="skills__category">
-          <h3 class="skills__cat-title">Frameworks &amp; Libraries</h3>
-          <div class="skills__tags">
-            <span class="skills__tag">PyTorch</span>
-            <span class="skills__tag">TensorFlow</span>
-            <span class="skills__tag">HuggingFace</span>
-            <span class="skills__tag">OpenCV</span>
-            <span class="skills__tag">LangChain</span>
-            <span class="skills__tag">n8n</span>
-            <span class="skills__tag">Pandas</span>
-            <span class="skills__tag">NumPy</span>
-          </div>
-        </div>
-        <div class="skills__category">
-          <h3 class="skills__cat-title">Backend &amp; Web</h3>
-          <div class="skills__tags">
-            <span class="skills__tag">Python</span>
-            <span class="skills__tag">HTML/CSS</span>
-            <span class="skills__tag">JavaScript</span>
-            <span class="skills__tag">Next.js</span>
-            <span class="skills__tag">FastAPI</span>
-            <span class="skills__tag">Flask</span>
-            <span class="skills__tag">React</span>
-          </div>
-        </div>
-        <div class="skills__category">
-          <h3 class="skills__cat-title">Databases &amp; Cloud</h3>
-          <div class="skills__tags">
-            <span class="skills__tag">PostgreSQL</span>
-            <span class="skills__tag">MongoDB</span>
-            <span class="skills__tag">Pinecone</span>
-            <span class="skills__tag">Firebase</span>
-            <span class="skills__tag">Docker</span>
-            <span class="skills__tag">GCP</span>
-            <span class="skills__tag">Vercel</span>
-            <span class="skills__tag">CI/CD</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════════ PROJECTS (Draggable) ═══════════════════ -->
-  <section id="projects" class="projects" data-section="projects">
-    <div class="projects__header reveal">
-      <h2 class="projects__title">Projects</h2>
-      <p class="projects__subtitle">Drag to explore. Click for details.</p>
-    </div>
-    
-    <div class="projects__drag-container" id="projects-drag-container">
-      <div class="projects__drag-track" id="projects-track">
-        
-        <!-- PROJECT 1: Svarra -->
-        <article class="project-drag-card" data-project-id="svarra">
-          <div class="project-drag-card__image" style="background-image: url('/images/svarra.png')"></div>
-          <div class="project-drag-card__info">
-            <h3 class="project-drag-card__name">Svarra</h3>
-            <p class="project-drag-card__tech">Python · FastAPI · Multi-Agent</p>
-          </div>
-        </article>
-
-        <!-- PROJECT 2: Offline P2P Blockchain -->
-        <article class="project-drag-card" data-project-id="offline-p2p-blockchain">
-          <div class="project-drag-card__image" style="background-image: url('/images/project4.png')"></div>
-          <div class="project-drag-card__info">
-            <h3 class="project-drag-card__name">Offline P2P Blockchain Wallet</h3>
-            <p class="project-drag-card__tech">React · Firebase · Blockchain</p>
-          </div>
-        </article>
-
-        <!-- PROJECT 3: Embedded ADAS -->
-        <article class="project-drag-card" data-project-id="embedded-adas">
-          <div class="project-drag-card__image" style="background-image: url('/images/project1.png')"></div>
-          <div class="project-drag-card__info">
-            <h3 class="project-drag-card__name">Embedded ADAS Prototype</h3>
-            <p class="project-drag-card__tech">Raspberry Pi · YOLOv12n · Quantization</p>
-          </div>
-        </article>
-
-        <!-- PROJECT 4: YOLO-OptiMob -->
-        <article class="project-drag-card" data-project-id="yolo-optimob">
-          <div class="project-drag-card__image" style="background-image: url('/images/project2.png')"></div>
-          <div class="project-drag-card__info">
-            <h3 class="project-drag-card__name">YOLO-OptiMob</h3>
-            <p class="project-drag-card__tech">YOLO11 · TFLite · Pruning</p>
-          </div>
-        </article>
-
-        <!-- PROJECT 5: BLIP -->
-        <article class="project-drag-card" data-project-id="vision-language-scene">
-          <div class="project-drag-card__image" style="background-image: url('/images/project3.png')"></div>
-          <div class="project-drag-card__info">
-            <h3 class="project-drag-card__name">Vision-Language Scene Understanding</h3>
-            <p class="project-drag-card__tech">BLIP · PyTorch · VLMs</p>
-          </div>
-        </article>
-
-        <!-- PROJECT 6: RAG Medical -->
-        <article class="project-drag-card" data-project-id="agentic-rag-medical">
-          <div class="project-drag-card__image" style="background-image: url('/images/project5.png')"></div>
-          <div class="project-drag-card__info">
-            <h3 class="project-drag-card__name">Agentic RAG Medical Data Extractor</h3>
-            <p class="project-drag-card__tech">Gemini · Pinecone · n8n</p>
-          </div>
-        </article>
-
-        <!-- PROJECT 7: Elderly Care -->
-        <article class="project-drag-card" data-project-id="elderly-care">
-          <div class="project-drag-card__image" style="background-image: url('/images/project6.png')"></div>
-          <div class="project-drag-card__info">
-            <h3 class="project-drag-card__name">Elderly Care Platform</h3>
-            <p class="project-drag-card__tech">MERN · Firebase · React</p>
-          </div>
-        </article>
-
-      </div>
-    </div>
-    
-    <div class="projects__cta reveal">
-      <p class="projects__cta-text">Want to explore the code behind these systems?</p>
-      <a href="https://github.com/Cobot69" target="_blank" class="projects__cta-btn">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+      <a class="nav__brand" href="/" aria-label="Anish Bhat — home">
+        <svg class="nav__mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"
+          aria-hidden="true">
+          <path d="M12 1.6 13.9 9 21.4 12 13.9 15 12 22.4 10.1 15 2.6 12 10.1 9z" />
         </svg>
-        Explore on GitHub
+        <span>Anish Bhat</span>
       </a>
-      <p class="projects__cta-sub">Always open to discussions, collaborations, and exploring new engineering challenges.</p>
-    </div>
-  </section>
 
-  <!-- PROJECT MODAL -->
-  <div class="project-modal" id="project-modal">
-    <div class="project-modal__overlay" id="project-modal-close"></div>
-    <div class="project-modal__content">
-      <button class="project-modal__close-btn" id="project-modal-close-btn">&times;</button>
-      <div class="project-modal__scrollable">
-        <div class="project-modal__image" id="modal-image"></div>
-        <div class="project-modal__details">
-          <h2 class="project-modal__title" id="modal-title">Project Title</h2>
-          <p class="project-modal__desc" id="modal-desc">Project description goes here.</p>
-          
-          <div class="project-modal__section">
-            <h4>Problem Solved</h4>
+      <nav class="nav__links" id="nav-links" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#focus">What I do</a>
+        <a href="#research">Research</a>
+        <a href="#blog">Blog</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
+        <a href="/Anish_AIML_007.pdf" target="_blank" rel="noopener">Résumé ↗</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch colour theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+            stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+          </svg>
+        </button>
+        <a class="btn btn--solid btn--sm nav__cta" href="#contact">Let's talk <span class="btn__arrow"
+            aria-hidden="true">→</span></a>
+        <button class="nav__burger" id="nav-burger" type="button" aria-label="Toggle menu" aria-expanded="false"
+          aria-controls="nav-links">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ═══════════════ HERO ═══════════════ -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="shell">
+        <div class="hero__grid">
+
+          <div class="hero__copy">
+            <h1 class="display hero__title">
+              <span class="hero__word" style="--i:0"><span>Most</span></span>
+              <span class="hero__word" style="--i:1"><span>of</span></span>
+              <span class="hero__word" style="--i:2"><span>what</span></span>
+              <span class="hero__word" style="--i:3"><span>you</span></span>
+              <span class="hero__word" style="--i:4"><span>see</span></span>
+              <span class="hero__word" style="--i:5"><span>online</span></span>
+              <span class="hero__word" style="--i:6"><span>was</span></span>
+              <span class="hero__word" style="--i:7"><span>chosen</span></span>
+              <span class="hero__word" style="--i:8"><span>for</span></span>
+              <span class="hero__word" style="--i:9"><span>you.</span></span>
+              <span class="hero__line2">
+                <span class="hero__word" style="--i:10"><span><em>I build the part that chooses.</em></span></span>
+              </span>
+            </h1>
+
+            <p class="hero__sub">
+              AI engineer. I work on recommendation and personalisation: the ranking models that
+              decide what a product shows you next, and the retrieval, feature pipelines and
+              serving layers that keep them standing up under real traffic. I want the whole chain
+              rather than one link of it, because the failures that matter almost always hide in
+              the joins between them. I pull a problem apart to first principles before I reach
+              for a tool, and I do not leave one half-solved.
+            </p>
+
+            <div class="hero__cta">
+              <a class="btn btn--solid btn--lg" href="#work" data-magnetic>See what I've built <span
+                  class="btn__arrow" aria-hidden="true">&#8594;</span></a>
+              <a class="btn btn--ghost btn--lg" href="#blog">Read the blog <span class="btn__arrow"
+                  aria-hidden="true">&#8594;</span></a>
+            </div>
+          </div>
+
+          <div class="hero__visual">
+            <figure class="hero__portrait" data-reveal="scale">
+              <img src="/profile.webp" alt="Anish Bhat, AI engineer" width="760" height="760"
+                fetchpriority="high" decoding="async" />
+            </figure>
+          </div>
+        </div>
+
+        <aside class="hero__now">
+          <p class="hero__now-label">Right now</p>
+          <p class="hero__now-text">
+            Deep in recommendation and personalisation. Learning it properly, building with it, and
+            trying to be a little better at it than I was yesterday. Alongside that, voice agents and
+            the automation work that pays for the experiments.
+          </p>
+        </aside>
+
+        <div class="hero__facts">
+          <div class="hero__fact"><b data-count="10">10+</b><span>Things built end to end</span></div>
+          <div class="hero__fact"><b data-count="3">3</b><span>Research papers</span></div>
+          <div class="hero__fact"><b data-count="3">3+</b><span>Years building</span></div>
+          <div class="hero__fact"><b>Open</b><span>To collaboration</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ MARQUEE ═══════════════ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track" id="marquee-track">
+        <span class="marquee__item">Recommendation &amp; Ranking</span>
+        <span class="marquee__item">Customer Personalisation</span>
+        <span class="marquee__item">Voice AI</span>
+        <span class="marquee__item">Multi-Agent Orchestration</span>
+        <span class="marquee__item">Retrieval-Augmented Generation</span>
+        <span class="marquee__item">Model Quantization</span>
+        <span class="marquee__item">Edge Deployment</span>
+        <span class="marquee__item">Evaluation &amp; Observability</span>
+      </div>
+    </div>
+
+    <!-- ═══════════════ WHAT I DO ═══════════════ -->
+    <section class="section" id="focus">
+      <div class="shell">
+        <div class="sec-head">
+          <div data-reveal>
+            <h2 class="display h-lg">Four problems<br />I go <em>deep</em> on.</h2>
+          </div>
+          <div class="sec-head__right" data-reveal style="--reveal-delay:.1s">
+            <p>
+              Not a list of every library I have opened. These are the areas where I have shipped
+              something, been paid for it, or published on it. I work from first principles: strip a
+              problem down to what is actually true, then rebuild from there. The hard part is rarely
+              the model. It is understanding the person on the other side of it well enough to know
+              what the model is even for.
+            </p>
+          </div>
+        </div>
+
+        <div class="caps" data-stagger>
+          <article class="cap cap--now" data-reveal>
+            <p class="cap__num"><span class="cap__flag">Current focus</span></p>
+            <h3 class="cap__title">Recommendation &amp; personalisation</h3>
+            <p class="cap__text">
+              Ranking that reacts to what someone did thirty seconds ago, not last night. Behavioural
+              features, candidate generation, cold start, and offline/online evaluation that doesn't
+              flatter itself.
+            </p>
+            <div class="cap__tools"><span>PyTorch</span><span>Vector search</span><span>Redis</span><span>Feature
+                pipelines</span><span>A/B testing</span></div>
+          </article>
+
+          <article class="cap" data-reveal style="--reveal-delay:.08s">
+            <p class="cap__num">Shipped</p>
+            <h3 class="cap__title">Voice AI &amp; agentic automation</h3>
+            <p class="cap__text">
+              Multi-agent orchestration that holds a real phone conversation: telephony, event-driven
+              webhooks, shared state, and the recovery paths that stop one bad turn taking down the call.
+            </p>
+            <div class="cap__tools"><span>FastAPI</span><span>Vapi</span><span>Twilio</span><span>n8n</span><span>Supabase</span>
+            </div>
+          </article>
+
+          <article class="cap" data-reveal style="--reveal-delay:.16s">
+            <p class="cap__num">Published</p>
+            <h3 class="cap__title">ML on constrained hardware</h3>
+            <p class="cap__text">
+              Training, pruning and quantizing models until they fit the device, then benchmarking them
+              honestly on the hardware, not on a spec sheet. Three published papers came out of this.
+            </p>
+            <div class="cap__tools"><span>YOLO</span><span>TFLite</span><span>INT8</span><span>OpenCV</span><span>Raspberry
+                Pi</span></div>
+          </article>
+
+          <article class="cap" data-reveal style="--reveal-delay:.24s">
+            <p class="cap__num">Every project</p>
+            <h3 class="cap__title">The engineering around the model</h3>
+            <p class="cap__text">
+              The 90% that decides whether a model is useful: typed Python services, idempotent webhooks,
+              sane database schemas, containers, CI/CD, and monitoring that catches a model going quietly
+              wrong.
+            </p>
+            <div class="cap__tools"><span>Python</span><span>PostgreSQL</span><span>Docker</span><span>GCP</span><span>CI/CD</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Legacy anchor, kept so old /#projects links still land here -->
+    <span id="projects" class="anchor-alias" aria-hidden="true"></span>
+
+    <!-- ═══════════════ WORK ═══════════════ -->
+    <section class="section section--sunk section--line" id="work">
+      <div class="shell">
+        <div class="sec-head">
+          <div data-reveal>
+            <h2 class="display h-lg">Things I built to<br />answer a <em>question</em>.</h2>
+          </div>
+          <div class="sec-head__right" data-reveal style="--reveal-delay:.1s">
+            <p>
+              Can four agents hold a phone call without talking over each other? How small can a
+              detection model get before it stops being useful? Can a payment settle with no internet
+              at all? Different domain, different stack, every time. Open a card for the problem, the
+              architecture and what came out of it.
+            </p>
+            <a class="link" href="https://github.com/Cobot69" target="_blank" rel="noopener">All code on GitHub <span
+                aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <div class="work__grid" id="work-grid"><!-- rendered from main.js --></div>
+      </div>
+    </section>
+
+    <!-- project modal -->
+    <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+      <div class="modal__scrim" data-modal-close></div>
+      <div class="modal__panel" id="modal-panel">
+        <button class="modal__close" type="button" data-modal-close aria-label="Close">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
+        </button>
+        <div class="modal__media" id="modal-media"></div>
+        <div class="modal__body">
+          <h2 class="modal__title" id="modal-title"></h2>
+          <p class="modal__desc" id="modal-desc"></p>
+          <div class="modal__block">
+            <h4>Problem solved</h4>
             <p id="modal-problem"></p>
           </div>
-
-          <div class="project-modal__section">
+          <div class="modal__block">
             <h4>Architecture</h4>
             <p id="modal-architecture"></p>
           </div>
-
-          <div class="project-modal__section">
-            <h4>Key Outcomes</h4>
+          <div class="modal__block">
+            <h4>Key outcomes</h4>
             <ul id="modal-outcomes"></ul>
           </div>
-
-          <div class="project-modal__tech" id="modal-tech">
-            <!-- Tech stack pills -->
-          </div>
-
-          <div class="project-modal__links" id="modal-links">
-            <!-- Dynamic Links -->
+          <div class="modal__block">
+            <h4>Stack</h4>
+            <div class="modal__stack" id="modal-stack"></div>
+            <div class="modal__links" id="modal-links"></div>
           </div>
         </div>
       </div>
     </div>
-  </div>
 
-  <!-- ═══════════════════ EXPERIENCE ═══════════════════ -->
-  <section id="experience" class="experience" data-section="experience">
-    <div class="experience__container reveal">
-      <h2 class="experience__heading">Professional Experience</h2>
-      <div class="experience__list">
-        
-        <div class="experience__item">
-          <div class="experience__meta">
-            <span class="experience__date">Feb 2025 – Apr 2025</span>
-            <h3 class="experience__role">Embedded AI Intern</h3>
-            <span class="experience__company">Decibels Lab · Bengaluru, India</span>
-          </div>
-          <ul class="experience__details">
-            <li>Trained and evaluated YOLOv11 object detection models on KITTI datasets using statistical validation metrics, achieving a 65% reduction in model size through structured pruning and INT8 quantization.</li>
-            <li>Engineered preprocessing and feature-extraction pipelines for autonomous-driving datasets, boosting realtime detection throughput by 20% across Raspberry Pi and Jetson Nano edge devices.</li>
-            <li>Structured a scalable backend ML pipeline integrating realtime object detection, lane detection, and sensor fusion at approximately 210ms end-to-end latency, resolving synchronization and inference bottlenecks.</li>
-            <li>Containerized embedded AI services with Docker and exposed REST APIs for telemetry and monitoring, maintaining structured GitHub branching and deployment workflows.</li>
-          </ul>
-        </div>
-
-        <div class="experience__item">
-          <div class="experience__meta">
-            <span class="experience__date">Dec 2024 – Jun 2026</span>
-            <h3 class="experience__role">AI Engineer & Automation Developer</h3>
-            <span class="experience__company">Independent Freelance · Remote</span>
-          </div>
-          <ul class="experience__details">
-            <li>Built and deployed a full-stack e-commerce platform for a clothing brand using Medusa.js with a customized backend, product catalog, and order-management workflows; owned architecture, integration, and deployment end-to-end. Ran Instagram-led marketing for the brand, growing monthly reach to 200K+ views in 3 months and contributing to an estimated 30% month-over-month revenue increase.</li>
-            <li>Developed and deployed a multimodal assistive AI prototype (BLIP-2 vision-language model, STT/TTS pipelines) for realtime scene understanding, integrating stereo cameras and Bluetooth modules; optimized inference for Raspberry Pi 5 edge deployment.</li>
-            <li>Architected Svarra, a multi-agent AI voice automation platform with 4 specialized agents (FastAPI, Next.js) for inbound/outbound calling, lead qualification, and appointment booking, using event-driven webhook orchestration (n8n, Supabase, Twilio, Vapi, ElevenLabs); built a realtime analytics dashboard for call cost and conversion tracking.</li>
-            <li>Delivered AI-assisted digital strategy, ad campaigns, and WhatsApp automation for additional small businesses, improving customer engagement and order handling.</li>
-          </ul>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════════ JOURNEY (Dynamic Vertical Curved Path) ═══════════════════ -->
-  <section id="journey" class="journey" data-section="journey">
-    <div class="journey__container">
-      <h2 class="journey__heading reveal">The Journey</h2>
-      
-      <div class="journey__roadmap">
-        <!-- Connecting SVG Path: A vertical winding road -->
-        <svg class="journey__svg" viewBox="0 0 1000 2100" preserveAspectRatio="none">
-          <!-- Background dotted path -->
-          <path class="journey__path" d="M 500 0 C 900 100, 900 200, 500 300 C 100 400, 100 500, 500 600 C 900 700, 900 800, 500 900 C 100 1000, 100 1100, 500 1200 C 900 1300, 900 1400, 500 1500 C 100 1600, 100 1700, 500 1800 C 900 1900, 900 2000, 500 2100" fill="none" stroke="var(--border-light)" stroke-width="4" stroke-dasharray="12,12" />
-          
-          <!-- Foreground animated solid path -->
-          <path class="journey__path-fill" id="journey-path-fill" d="M 500 0 C 900 100, 900 200, 500 300 C 100 400, 100 500, 500 600 C 900 700, 900 800, 500 900 C 100 1000, 100 1100, 500 1200 C 900 1300, 900 1400, 500 1500 C 100 1600, 100 1700, 500 1800 C 900 1900, 900 2000, 500 2100" fill="none" stroke="var(--accent-gold)" stroke-width="6" />
-        </svg>
-
-        <div class="journey__nodes">
-          
-          <!-- Node 1: Apex Right (x=800, y=150) -> Card on Left -->
-          <div class="journey__node journey__node--animated" style="left: 80%; top: 7.14%;">
-            <div class="journey__dot"></div>
-            <div class="journey__card journey__card--left">
-              <span class="journey__year">2004</span>
-              <h3>The Beginning</h3>
-              <p>Born into the world. The start of curiosity and the beginning of a lifelong journey of learning.</p>
-            </div>
-          </div>
-
-          <!-- Node 2: Apex Left (x=200, y=450) -> Card on Right -->
-          <div class="journey__node journey__node--animated" style="left: 20%; top: 21.42%;">
-            <div class="journey__dot"></div>
-            <div class="journey__card journey__card--right">
-              <span class="journey__year">2010 — 2016</span>
-              <h3>The Formative Spark</h3>
-              <p>Got into many things, learned how everything works. Explored everything from art to technology with boundless enthusiasm.</p>
-            </div>
-          </div>
-
-          <!-- Node 3: Apex Right (x=800, y=750) -> Card on Left -->
-          <div class="journey__node journey__node--animated" style="left: 80%; top: 35.71%;">
-            <div class="journey__dot"></div>
-            <div class="journey__card journey__card--left">
-              <span class="journey__year">2016 — 2019</span>
-              <h3>Growth &amp; Leadership</h3>
-              <p>Participated in school events, won state-level competitions in art/drawing and sports. Built a strong academic foundation and led multiple teams, discovering my leadership qualities.</p>
-            </div>
-          </div>
-
-          <!-- Node 4: Apex Left (x=200, y=1050) -> Card on Right -->
-          <div class="journey__node journey__node--animated" style="left: 20%; top: 50%;">
-            <div class="journey__dot"></div>
-            <div class="journey__card journey__card--right">
-              <span class="journey__year">2020</span>
-              <h3>10th Boards &amp; Corona</h3>
-              <p>Vishwadarshana Central School, Yellapur. Completed 10th grade just as the pandemic forced the world indoors, accelerating my shift to digital problem-solving.</p>
-            </div>
-          </div>
-
-          <!-- Node 5: Apex Right (x=800, y=1350) -> Card on Left -->
-          <div class="journey__node journey__node--animated" style="left: 80%; top: 64.28%;">
-            <div class="journey__dot"></div>
-            <div class="journey__card journey__card--left">
-              <span class="journey__year">2022</span>
-              <h3>The Pivot: Expert PU College</h3>
-              <p>Mangaluru. Prepared for NEET and a medical career, but ultimately pivoted to engineering, driven by a deep passion and enthusiasm for building solutions.</p>
-            </div>
-          </div>
-
-          <!-- Node 6: Apex Left (x=200, y=1650) -> Card on Right -->
-          <div class="journey__node journey__node--animated" style="left: 20%; top: 78.57%;">
-            <div class="journey__dot"></div>
-            <div class="journey__card journey__card--right">
-              <span class="journey__year">2024</span>
-              <h3>The Explorer Phase</h3>
-              <p>Explored the real world, made new friends, lost old ones, learned new skills, traveled, and experienced life while riding the generative AI wave.</p>
-            </div>
-          </div>
-
-          <!-- Node 7: Apex Right (x=800, y=1950) -> Card on Left -->
-          <div class="journey__node journey__node--animated" style="left: 80%; top: 92.85%;">
-            <div class="journey__dot"></div>
-            <div class="journey__card journey__card--left">
-              <span class="journey__year">2026</span>
-              <h3>Graduation &amp; Beyond</h3>
-              <p>Looking for better opportunities for holistic growth. Ready to apply critical thinking and engineering rigor to shape the world positively.</p>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════════ MYSELF ═══════════════════ -->
-  <section id="myself" class="myself" data-section="myself">
-    <div class="myself__container reveal">
-      <div class="myself__text-side">
-        <p class="myself__label">Beyond the code</p>
-        <h2 class="myself__heading">The Constant Learner</h2>
-        <p class="myself__description">
-          I am driven by a relentless curiosity—finding and mastering new things excites me. I am a quick learner who thrives in unknown territories, exploring both the digital world we build and the physical world we inhabit.
-        </p>
-        <p class="myself__description">
-          I never give up on a problem midway. I believe in pushing through the friction, breaking down complexities, and persisting until an elegant solution is found. My engineering philosophy is built on relentless iterations and an unwavering commitment to growth.
-        </p>
-        <blockquote class="myself__quote">
-          <p>"I have no special talent. I am only passionately curious."</p>
-          <cite>— Albert Einstein</cite>
+    <!-- ═══════════════ PHILOSOPHY ═══════════════ -->
+    <section class="section philosophy" id="philosophy">
+      <div class="shell philosophy__inner" data-reveal>
+        <span class="philosophy__mark" aria-hidden="true">“</span>
+        <blockquote class="philosophy__quote">
+          Innovation isn't just about writing scalable code. It's about <em>creative problem-solving</em>,
+          critical thinking, and the ability to shape both technical decisions and the people around you
+          to build systems that matter.
         </blockquote>
-        <div class="myself__socials">
-          <a href="https://linkedin.com/in/anishbhat00" target="_blank" class="myself__social-link"
-            aria-label="LinkedIn">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
-              <rect x="2" y="9" width="4" height="12" />
-              <circle cx="4" cy="4" r="2" />
-            </svg>
-            <span>LinkedIn</span>
-          </a>
-          <a href="https://github.com/Cobot69" target="_blank" class="myself__social-link" aria-label="GitHub">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-              <path
-                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
-            </svg>
-            <span>GitHub</span>
-          </a>
-          <a href="https://www.instagram.com/anishbhat1/" target="_blank" class="myself__social-link" aria-label="Instagram">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
-              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
-              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
-            </svg>
-            <span>Instagram</span>
-          </a>
-        </div>
+        <p class="philosophy__by">— Anish Bhat</p>
       </div>
-      <div class="myself__visual-side">
-        <div class="myself__slideshow" id="myself-slideshow">
-          <!-- Add your 5 portrait images exactly as named below in the /images folder -->
-          <div class="myself__slide active" data-shape="arch">
-            <div class="myself__slide-inner" style="background-image: url('images/myself-1.jpg')"></div>
-          </div>
-          <div class="myself__slide" data-shape="soft">
-            <div class="myself__slide-inner" style="background-image: url('images/myself-2.jpg')"></div>
-          </div>
-          <div class="myself__slide" data-shape="round-top">
-            <div class="myself__slide-inner" style="background-image: url('images/myself-3.jpg')"></div>
-          </div>
-          <div class="myself__slide" data-shape="organic">
-            <div class="myself__slide-inner" style="background-image: url('images/myself-4.jpg')"></div>
-          </div>
-          <div class="myself__slide" data-shape="pebble">
-            <div class="myself__slide-inner" style="background-image: url('images/myself-5.jpg')"></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ═══════════════════ RESEARCH ═══════════════════ -->
-  <section id="research" class="research" data-section="research">
-    <div class="research__container reveal">
-      <h2 class="research__heading">Research Publications</h2>
-      <div class="research__grid">
-        <div class="research__card" data-expandable>
-          <div class="research__card-inner">
-            <span class="research__card-badge">2025 · ICCIS</span>
-            <h3>LongDocAI: A Quantized Modular Pipeline for Multimodal PDF Summarization and QA</h3>
-            <p class="research__card-preview">Develop a quantized multimodal framework for scientific document summarization. Combined OCR-free Donut parser with BARTlarge-CNN.</p>
-            <div class="research__card-expanded">
-              <p>The rapid expansion of scientific literature has made it increasingly difficult for researchers to extract meaningful insights from dense academic documents. We introduce LongDocAI, a multimodal, multi-model framework designed to efficiently understand and interact with scholarly PDFs at scale. The system combines Donut, an OCR-free document parser, with a hybrid summarization module based on BARTlarge- CNN, trained respectively on over 200,000 paper-summary pairs and 30,000+ question-answer examples.</p>
-              <p>To ensure faster and resourceefficient inference, we apply LLM.int8 post-training quantization across all transformer models, significantly reducing memory usage and latency without compromising output quality. LongDocAI is built as a unified pipeline that handles both layout-aware parsing and semantic-level understanding through summarization and interactive question answering.</p>
-              <p><strong>Results:</strong> 15% improvement in ROUGEL, 28% boost in METEOR, 85.3% QA accuracy. 70% reduction in model size and 40% decrease in latency.</p>
-            </div>
-            <button class="research__card-toggle" aria-label="Expand">
-              <span class="research__toggle-text">Read more</span>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <polyline points="6 9 12 15 18 9" />
-              </svg>
-            </button>
+    <!-- ═══════════════ RESEARCH ═══════════════ -->
+    <section class="section" id="research">
+      <div class="shell">
+        <div class="sec-head">
+          <div data-reveal>
+            <h2 class="display h-lg">Three papers on making<br />big models <em>small</em>.</h2>
+          </div>
+          <div class="sec-head__right" data-reveal style="--reveal-delay:.1s">
+            <p>
+              All three came out of the same constraint. A model that runs beautifully on a laptop
+              GPU is worth nothing if it has to live on a Raspberry Pi, so the work is pruning,
+              quantization, and benchmarking honestly on the hardware itself.
+            </p>
           </div>
         </div>
-        <div class="research__card" data-expandable>
-          <div class="research__card-inner">
-            <span class="research__card-badge">2025 · CIS</span>
-            <h3>Embedded Intelligent ADAS Car Prototype Using Raspberry Pi and YOLOv12n</h3>
-            <p class="research__card-preview">Deploy a low-latency ADAS system on resource-constrained embedded hardware using post-training INT8 quantization.</p>
-            <div class="research__card-expanded">
-              <p>This paper presents the design, quantization, and deployment of an embedded Advanced Driver Assistance System (ADAS) prototype on a Raspberry Pi 3, utilizing a custom-trained YOLOv12n object detection model. The system achieves real-time multi-class object detection and autonomous control of a test vehicle within the resource constraints of low-power edge devices.</p>
-              <p>To optimize performance, posttraining INT8 quantization was applied to YOLOv12n, resulting in over 65% reduction in model size and nearly 3× faster inference, with minimal accuracy loss. Object detection outputs are combined with ultrasonic sensor measurements to enable obstacle-aware vehicle control, including braking and navigation.</p>
-              <p><strong>Results:</strong> 6 FPS on RPi 3, 210ms control latency, >65% reduction in model size.</p>
-            </div>
-            <button class="research__card-toggle" aria-label="Expand">
-              <span class="research__toggle-text">Read more</span>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <polyline points="6 9 12 15 18 9" />
-              </svg>
-            </button>
-          </div>
-        </div>
-        <div class="research__card" data-expandable>
-          <div class="research__card-inner">
-            <span class="research__card-badge">2025 · SPIN</span>
-            <h3>YOLO-OptiMob: A Pipeline for Optimizing YOLO11 Models for Edge Deployment</h3>
-            <p class="research__card-preview">Optimize YOLO11 models for mobile deployment via advanced compression techniques (40% L1 unstructured pruning and INT8 quantization).</p>
-            <div class="research__card-expanded">
-              <p>This paper introduces YOLO-OptiMob , a comprehensive pipeline for optimizing YOLO11 models for deployment on edge devices. The process begins with creating and preprocessing a custom dataset featuring seven object classes. The YOLO11 model is trained on this dataset and optimized using L1 unstructured pruning, with rates of 30%, 40%, and 50% evaluated.</p>
-              <p>Based on the results, a 40% pruning rate was selected as it offered the best balance between model size reduction and accuracy retention. Post-training INT8 quantization further compresses the model, reducing its size from 11.4 MB to 2.5 MB. The optimized model is then converted into TensorFlow Lite (TFLite) format, ensuring compatibility with Android-based edge devices.</p>
-              <p><strong>Results:</strong> Reduced model size from 11.4 MB to 2.5 MB while retaining high detection accuracy.</p>
-            </div>
-            <button class="research__card-toggle" aria-label="Expand">
-              <span class="research__toggle-text">Read more</span>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <polyline points="6 9 12 15 18 9" />
-              </svg>
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- ═══════════════════ BLOG (Teaser) ═══════════════════ -->
-  <section id="blog" class="blog" data-section="blog">
-    <div class="blog__container reveal">
-      <div class="blog__header">
-        <h2 class="blog__heading">Blog</h2>
-        <a href="./blog.html" class="blog__view-all">Explore All Posts ↗</a>
+        <div class="research__list" data-reveal="fade">
+
+          <article class="paper">
+            <button class="paper__head" type="button" aria-expanded="false" aria-controls="paper-1">
+              <span class="paper__meta">
+                <span class="paper__year">2025</span>
+                <span class="paper__venue">ICCIS</span>
+              </span>
+              <span>
+                <span class="paper__title">LongDocAI: A Quantized Modular Pipeline for Multimodal PDF Summarization
+                  and QA</span>
+                <span class="paper__lede">Develop a quantized multimodal framework for scientific document
+                  summarization. Combined OCR-free Donut parser with BARTlarge-CNN.</span>
+              </span>
+              <span class="paper__toggle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </span>
+            </button>
+            <div class="paper__panel" id="paper-1">
+              <div>
+                <div class="paper__content">
+                  <p>The rapid expansion of scientific literature has made it increasingly difficult for researchers
+                    to extract meaningful insights from dense academic documents. We introduce LongDocAI, a
+                    multimodal, multi-model framework designed to efficiently understand and interact with scholarly
+                    PDFs at scale. The system combines Donut, an OCR-free document parser, with a hybrid
+                    summarization module based on BARTlarge-CNN, trained respectively on over 200,000 paper-summary
+                    pairs and 30,000+ question-answer examples.</p>
+                  <p>To ensure faster and resource-efficient inference, we apply LLM.int8 post-training quantization
+                    across all transformer models, significantly reducing memory usage and latency without
+                    compromising output quality. LongDocAI is built as a unified pipeline that handles both
+                    layout-aware parsing and semantic-level understanding through summarization and interactive
+                    question answering.</p>
+                  <p class="paper__result"><strong>Results:</strong> 15% improvement in ROUGE-L, 28% boost in METEOR,
+                    85.3% QA accuracy. 70% reduction in model size and 40% decrease in latency.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="paper">
+            <button class="paper__head" type="button" aria-expanded="false" aria-controls="paper-2">
+              <span class="paper__meta">
+                <span class="paper__year">2025</span>
+                <span class="paper__venue">CIS</span>
+              </span>
+              <span>
+                <span class="paper__title">Embedded Intelligent ADAS Car Prototype Using Raspberry Pi and
+                  YOLOv12n</span>
+                <span class="paper__lede">Deploy a low-latency ADAS system on resource-constrained embedded hardware
+                  using post-training INT8 quantization.</span>
+              </span>
+              <span class="paper__toggle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </span>
+            </button>
+            <div class="paper__panel" id="paper-2">
+              <div>
+                <div class="paper__content">
+                  <p>This paper presents the design, quantization, and deployment of an embedded Advanced Driver
+                    Assistance System (ADAS) prototype on a Raspberry Pi 3, utilizing a custom-trained YOLOv12n object
+                    detection model. The system achieves real-time multi-class object detection and autonomous control
+                    of a test vehicle within the resource constraints of low-power edge devices.</p>
+                  <p>To optimize performance, post-training INT8 quantization was applied to YOLOv12n, resulting in
+                    over 65% reduction in model size and nearly 3× faster inference, with minimal accuracy loss.
+                    Object detection outputs are combined with ultrasonic sensor measurements to enable
+                    obstacle-aware vehicle control, including braking and navigation.</p>
+                  <p class="paper__result"><strong>Results:</strong> 6 FPS on RPi 3, 210 ms control latency, &gt;65%
+                    reduction in model size.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="paper">
+            <button class="paper__head" type="button" aria-expanded="false" aria-controls="paper-3">
+              <span class="paper__meta">
+                <span class="paper__year">2025</span>
+                <span class="paper__venue">SPIN</span>
+              </span>
+              <span>
+                <span class="paper__title">YOLO-OptiMob: A Pipeline for Optimizing YOLO11 Models for Edge
+                  Deployment</span>
+                <span class="paper__lede">Optimize YOLO11 models for mobile deployment via advanced compression
+                  techniques (40% L1 unstructured pruning and INT8 quantization).</span>
+              </span>
+              <span class="paper__toggle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </span>
+            </button>
+            <div class="paper__panel" id="paper-3">
+              <div>
+                <div class="paper__content">
+                  <p>This paper introduces YOLO-OptiMob, a comprehensive pipeline for optimizing YOLO11 models for
+                    deployment on edge devices. The process begins with creating and preprocessing a custom dataset
+                    featuring seven object classes. The YOLO11 model is trained on this dataset and optimized using L1
+                    unstructured pruning, with rates of 30%, 40%, and 50% evaluated.</p>
+                  <p>Based on the results, a 40% pruning rate was selected as it offered the best balance between
+                    model size reduction and accuracy retention. Post-training INT8 quantization further compresses
+                    the model, reducing its size from 11.4 MB to 2.5 MB. The optimized model is then converted into
+                    TensorFlow Lite (TFLite) format, ensuring compatibility with Android-based edge devices.</p>
+                  <p class="paper__result"><strong>Results:</strong> Reduced model size from 11.4 MB to 2.5 MB while
+                    retaining high detection accuracy.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
       </div>
-      <div class="blog__grid">
-        <article class="blog__card">
-          <div class="blog__card-tag">AI Agents</div>
-          <h3 class="blog__card-title">The Real-World Impact of AI Agents in Enterprise</h3>
-          <p class="blog__card-excerpt">
-            How autonomous AI agents are transforming customer service, sales pipelines, and operational
-            workflows — moving beyond chatbots into systems that think, plan, and execute.
+    </section>
+
+    <!-- ═══════════════ BLOG ═══════════════ -->
+    <section class="section section--sunk section--line" id="blog">
+      <div class="shell writing__grid">
+        <div data-reveal>
+          <h2 class="display h-lg">Notes from<br />the <em>build</em>.</h2>
+          <p class="lede" style="margin-top:20px">
+            Case studies, architecture decisions and post-mortems on recommendation and personalisation,
+            voice agents, automation, and the trade-offs nobody puts in the README.
           </p>
-          <div class="blog__card-footer">
-            <span class="blog__card-date">June 2025</span>
-            <a href="./blog.html" class="blog__card-read">Read More ↗</a>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px">
+            <a class="btn btn--ghost" href="/blog.html">Read all posts <span class="btn__arrow"
+                aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost" href="/rss.xml">RSS</a>
           </div>
-        </article>
-        <article class="blog__card">
-          <div class="blog__card-tag">Responsible AI</div>
-          <h3 class="blog__card-title">Building Responsible AI: Ethics in Production Systems</h3>
-          <p class="blog__card-excerpt">
-            Deploying AI at scale demands more than accuracy. Fairness, transparency, and accountability
-            must be engineered into every layer — from data pipelines to model outputs.
+        </div>
+
+        <div class="writing__feed" id="writing-feed" data-reveal style="--reveal-delay:.1s">
+          <!-- rendered from main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ EXPERIENCE ═══════════════ -->
+    <section class="section" id="experience">
+      <div class="shell">
+        <div class="sec-head">
+          <div data-reveal>
+            <h2 class="display h-lg">Where I've<br /><em>done</em> the work.</h2>
+          </div>
+        </div>
+
+        <div class="xp__list">
+          <article class="xp" data-reveal>
+            <div>
+              <p class="xp__when">Dec 2024 – Present</p>
+              <h3 class="xp__role">AI Engineer &amp; Automation Developer</h3>
+              <p class="xp__org">Independent Freelance · Remote</p>
+            </div>
+            <ul class="xp__points">
+              <li>Built and deployed a full-stack e-commerce platform for a clothing brand using Medusa.js with a
+                customized backend, product catalog, and order-management workflows; owned architecture, integration,
+                and deployment end-to-end. Ran Instagram-led marketing for the brand, growing monthly reach to 200K+
+                views in 3 months and contributing to an estimated 30% month-over-month revenue increase.</li>
+              <li>Developed and deployed a multimodal assistive AI prototype (BLIP-2 vision-language model, STT/TTS
+                pipelines) for realtime scene understanding, integrating stereo cameras and Bluetooth modules;
+                optimized inference for Raspberry Pi 5 edge deployment.</li>
+              <li>Architected Svarra, a multi-agent AI voice automation platform with 4 specialized agents (FastAPI,
+                Next.js) for inbound/outbound calling, lead qualification, and appointment booking, using
+                event-driven webhook orchestration (n8n, Supabase, Twilio, Vapi, ElevenLabs); built a realtime
+                analytics dashboard for call cost and conversion tracking.</li>
+              <li>Delivered AI-assisted digital strategy, ad campaigns, and WhatsApp automation for additional small
+                businesses, improving customer engagement and order handling.</li>
+            </ul>
+          </article>
+
+          <article class="xp" data-reveal>
+            <div>
+              <p class="xp__when">Feb 2025 – Apr 2025</p>
+              <h3 class="xp__role">Embedded AI Intern</h3>
+              <p class="xp__org">Decibels Lab · Bengaluru, India</p>
+            </div>
+            <ul class="xp__points">
+              <li>Trained and evaluated YOLOv11 object detection models on KITTI datasets using statistical validation
+                metrics, achieving a 65% reduction in model size through structured pruning and INT8 quantization.</li>
+              <li>Engineered preprocessing and feature-extraction pipelines for autonomous-driving datasets, boosting
+                realtime detection throughput by 20% across Raspberry Pi and Jetson Nano edge devices.</li>
+              <li>Structured a scalable backend ML pipeline integrating realtime object detection, lane detection, and
+                sensor fusion at approximately 210ms end-to-end latency, resolving synchronization and inference
+                bottlenecks.</li>
+              <li>Containerized embedded AI services with Docker and exposed REST APIs for telemetry and monitoring,
+                maintaining structured GitHub branching and deployment workflows.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Legacy anchor, kept so old /#myself links still land here -->
+    <span id="myself" class="anchor-alias" aria-hidden="true"></span>
+
+    <!-- ═══════════════ ABOUT ═══════════════ -->
+    <section class="section section--sunk section--line" id="about">
+      <div class="shell">
+        <div class="sec-head">
+          <div data-reveal>
+            <h2 class="display h-lg">The Constant<br /><em>Learner</em>.</h2>
+          </div>
+        </div>
+
+        <div class="beyond__grid">
+          <div class="beyond__body" data-reveal>
+            <p>
+              I am driven by a relentless curiosity. Finding and mastering new things excites me. I
+              am a quick learner who thrives in unknown territories, exploring both the digital
+              world we build and the physical world we inhabit.
+            </p>
+            <p>
+              I never give up on a problem midway. I believe in pushing through the friction,
+              breaking down complexities, and persisting until an elegant solution is found. My
+              engineering philosophy is built on relentless iterations and an unwavering commitment
+              to growth.
+            </p>
+            <p>
+              Day to day that means owning problems rather than tickets: the data, the model, the
+              service that serves it, and the measurement that proves whether it actually worked.
+              Right now most of that attention goes to recommendation and personalisation, and to
+              voice agents that have to behave sensibly when a real person is on the other end of
+              the line.
+            </p>
+            <p>
+              I tend to pull a problem apart to first principles before I reach for a tool, because
+              the expensive mistakes are almost always a wrong assumption rather than wrong code.
+              And the part I enjoy most is the human one: reading what people actually do instead of
+              what the dashboard says they do, disagreeing well, and explaining a technical decision
+              to someone who has to live with it.
+            </p>
+
+            <blockquote class="beyond__quote">
+              <p>I have no special talent. I am only passionately curious.</p>
+              <cite>— Albert Einstein</cite>
+            </blockquote>
+
+            <div class="caps" style="margin-top:34px">
+              <div class="cap">
+                <p class="cap__num">Education</p>
+                <h3 class="cap__title">KLE Technological University</h3>
+                <p class="cap__text">B.E. Computer Science (Artificial Intelligence) · Hubballi, Karnataka ·
+                  2022–2026.</p>
+              </div>
+              <div class="cap">
+                <p class="cap__num">Certifications &amp; honours</p>
+                <h3 class="cap__title">Selected recognition</h3>
+                <p class="cap__text">
+                  Getting Started with AI on Jetson Nano (NVIDIA).<br />
+                  Neo4j Certified Professional, Graph Data Science.<br />
+                  Building Knowledge Graphs with LLMs (Neo4j).<br />
+                  Winner, Smart India Hackathon internal round · Finalist &amp; team lead, HackKarnataka ·
+                  1st place, College Mechatronics Competition (130+ teams).
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <aside class="beyond__side" data-reveal style="--reveal-delay:.1s">
+            <a class="social-row" href="https://linkedin.com/in/anishbhat00" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+              <span><b>LinkedIn</b><small>in/anishbhat00</small></span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="social-row" href="https://github.com/Cobot69" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+              </svg>
+              <span><b>GitHub</b><small>Cobot69</small></span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="social-row" href="https://www.instagram.com/anishbhat1/" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+              <span><b>Instagram</b><small>anishbhat1</small></span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="social-row" href="/Anish_AIML_007.pdf" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <path d="M14 2v6h6M16 13H8M16 17H8M10 9H8" />
+              </svg>
+              <span><b>Résumé</b><small>PDF · one page</small></span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ CONTACT ═══════════════ -->
+    <section class="section" id="contact">
+      <div class="shell contact__grid">
+        <div data-reveal>
+          <h2 class="display h-lg">Let's <em>talk</em>.</h2>
+          <p class="pill pill--accent" style="margin-top:20px">
+            <span class="dot" aria-hidden="true" style="background:currentColor"></span>
+            Open to collaboration, problem-solving and projects
           </p>
-          <div class="blog__card-footer">
-            <span class="blog__card-date">April 2025</span>
-            <a href="./blog.html" class="blog__card-read">Read More ↗</a>
+          <p class="lede" style="margin-top:22px">
+            I'm always looking for conversations with people building at the frontier, whether it is
+            deep-tech ventures, clinical AI, audio/music technology, or early-stage environments where
+            engineering, research, and product ship together. If you have a hard problem and want to think
+            it through out loud, that's my favourite kind of message.
+          </p>
+
+          <form class="form" id="contact-form" novalidate>
+            <div class="form__row">
+              <div class="field">
+                <label class="sr-only" for="cf-name">Your name</label>
+                <input id="cf-name" name="name" type="text" placeholder="Your name" autocomplete="name" required />
+              </div>
+              <div class="field">
+                <label class="sr-only" for="cf-email">Your email</label>
+                <input id="cf-email" name="email" type="email" placeholder="Your email" autocomplete="email"
+                  required />
+              </div>
+            </div>
+            <div class="field">
+              <label class="sr-only" for="cf-message">Your message</label>
+              <textarea id="cf-message" name="message" rows="5" placeholder="What are you building?"
+                required></textarea>
+            </div>
+            <!-- honeypot -->
+            <input type="checkbox" name="botcheck" class="sr-only" tabindex="-1" autocomplete="off" />
+            <div>
+              <button class="btn btn--solid btn--lg" type="submit" id="cf-submit">Send message <span
+                  class="btn__arrow" aria-hidden="true">→</span></button>
+            </div>
+            <p class="form__note" id="cf-note" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="contact__cards" data-reveal style="--reveal-delay:.1s">
+          <a class="contact-card" href="mailto:bhata744@gmail.com">
+            <span>
+              <span class="contact-card__label">Email</span>
+              <span class="contact-card__value">bhata744@gmail.com</span>
+            </span>
+            <span class="contact-card__arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="contact-card" href="tel:+916362253632">
+            <span>
+              <span class="contact-card__label">Phone</span>
+              <span class="contact-card__value">+91 63622 53632</span>
+            </span>
+            <span class="contact-card__arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="contact-card" href="https://linkedin.com/in/anishbhat00" target="_blank" rel="noopener">
+            <span>
+              <span class="contact-card__label">LinkedIn</span>
+              <span class="contact-card__value">linkedin.com/in/anishbhat00</span>
+            </span>
+            <span class="contact-card__arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="contact-card" href="https://github.com/Cobot69" target="_blank" rel="noopener">
+            <span>
+              <span class="contact-card__label">GitHub</span>
+              <span class="contact-card__value">github.com/Cobot69</span>
+            </span>
+            <span class="contact-card__arrow" aria-hidden="true">↗</span>
+          </a>
+          <div class="contact-card">
+            <span>
+              <span class="contact-card__label">Location</span>
+              <span class="contact-card__value">Bengaluru, Karnataka, India</span>
+            </span>
           </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════════ CONTACT ═══════════════════ -->
-  <section id="contact" class="contact" data-section="contact">
-    <div class="contact__container reveal">
-      <div class="contact__form-side">
-        <span class="contact__label">CONTACT</span>
-        <h2 class="contact__heading">Let's <em>talk</em></h2>
-        <div class="contact__badge">
-          <span class="contact__badge-dot"></span>
-          Currently exploring new opportunities
-        </div>
-        <p class="contact__text">
-          I'm always looking for conversations with people building at the
-          frontier — whether it's deep-tech ventures, clinical AI, audio/music
-          technology, or early-stage environments where engineering, research,
-          and product ship together.
-        </p>
-        <form class="contact__form" id="contact-form">
-          <input type="text" id="contact-name" class="contact__input" placeholder="Your name" required />
-          <input type="email" id="contact-email" class="contact__input" placeholder="Your email" required />
-          <textarea id="contact-message" class="contact__textarea" placeholder="Your message..." rows="5"
-            required></textarea>
-          <button type="submit" class="contact__submit" id="contact-submit">SEND MESSAGE ↗</button>
-        </form>
-      </div>
-      <div class="contact__info-side">
-        <div class="contact__info-card">
-          <span class="contact__info-label">EMAIL</span>
-          <span class="contact__info-value">bhata744@gmail.com</span>
-          <span class="contact__info-arrow">↗</span>
-        </div>
-        <div class="contact__info-card">
-          <span class="contact__info-label">PHONE</span>
-          <span class="contact__info-value">+91 6362253632</span>
-          <span class="contact__info-arrow">↗</span>
-        </div>
-        <div class="contact__info-card">
-          <span class="contact__info-label">LINKEDIN</span>
-          <span class="contact__info-value">linkedin.com/in/anishbhat00</span>
-          <span class="contact__info-arrow">↗</span>
-        </div>
-        <div class="contact__info-card">
-          <span class="contact__info-label">GITHUB</span>
-          <span class="contact__info-value">github.com/Cobot69</span>
-          <span class="contact__info-arrow">↗</span>
-        </div>
-        <div class="contact__info-card">
-          <span class="contact__info-label">WEBSITE</span>
-          <span class="contact__info-value">anishbhat.in</span>
-        </div>
-        <div class="contact__info-card">
-          <span class="contact__info-label">LOCATION</span>
-          <span class="contact__info-value">Bengaluru, Karnataka, India</span>
+          <div class="contact-card">
+            <span>
+              <span class="contact-card__label">Website</span>
+              <span class="contact-card__value">anishbhat.in</span>
+            </span>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ═══════════════════ CLOSING QUOTE ═══════════════════ -->
-  <section class="closing" data-section="closing">
-    <div class="closing__container reveal">
-      <blockquote class="closing__quote">
-        <p>Innovation isn't just about writing scalable code. It's about creative problem-solving, critical thinking, and the ability to shape both technical decisions and the people around you to build systems that matter.</p>
-      </blockquote>
-      <p class="closing__name">— Anish Bhat</p>
-    </div>
-  </section>
+  </main>
 
-  <!-- ═══════════════════ FOOTER ═══════════════════ -->
+  <!-- ═══════════════ FOOTER ═══════════════ -->
   <footer class="footer">
-    <p>&copy; 2026 Anish Bhat. Crafted with intention.</p>
+    <svg class="footer__ridge" viewBox="0 0 1440 190" preserveAspectRatio="none" aria-hidden="true" fill="none"
+      stroke="currentColor" stroke-width="1">
+      <path d="M0 150 C 180 118 300 170 460 128 C 640 80 760 158 920 122 C 1100 82 1250 148 1440 108" />
+      <path d="M0 176 C 200 150 320 188 500 156 C 700 120 820 180 1000 150 C 1180 120 1280 172 1440 142" />
+      <path d="M0 124 C 160 96 280 140 440 104 C 620 64 740 128 900 96 C 1080 60 1260 120 1440 86" opacity=".55" />
+    </svg>
+    <div class="shell footer__inner">
+      <h2 class="footer__title" data-reveal>Let's build what's <em>next</em>.</h2>
+      <p class="footer__text" data-reveal style="--reveal-delay:.06s">
+        Open to collaboration, problem-solving conversations and projects worth arguing about.
+      </p>
+      <div class="footer__socials" data-reveal style="--reveal-delay:.12s">
+        <a class="icon-btn" href="https://github.com/Cobot69" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+          </svg>
+        </a>
+        <a class="icon-btn" href="https://linkedin.com/in/anishbhat00" target="_blank" rel="noopener"
+          aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+            <rect x="2" y="9" width="4" height="12" />
+            <circle cx="4" cy="4" r="2" />
+          </svg>
+        </a>
+        <a class="icon-btn" href="https://www.instagram.com/anishbhat1/" target="_blank" rel="noopener"
+          aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+          </svg>
+        </a>
+        <a class="icon-btn" href="mailto:bhata744@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+            <path d="m2 7 10 7 10-7" />
+          </svg>
+        </a>
+      </div>
+
+      <div class="footer__bar">
+        <p>© <span id="year">2026</span> Anish Bhat · Crafted with intention.</p>
+        <nav aria-label="Footer">
+          <a href="#work">Work</a>
+          <a href="#research">Research</a>
+          <a href="/blog.html">Blog</a>
+          <a href="/rss.xml">RSS</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </div>
   </footer>
+
+  <button class="to-top" id="to-top" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9"
+      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5M5 12l7-7 7 7" />
+    </svg>
+  </button>
 
   <script type="module" src="./main.js"></script>
 </body>
+
 </html>
